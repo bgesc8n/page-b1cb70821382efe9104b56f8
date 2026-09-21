@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qysmk.cn/sitemap.xml
